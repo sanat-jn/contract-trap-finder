@@ -1,0 +1,24 @@
+# Core ML stack (PyTorch only — do not install TensorFlow)
+torch>=2.2.0
+transformers>=4.40.0
+datasets>=2.19.0
+tokenizers>=0.19.0
+sentencepiece>=0.2.0
+protobuf>=4.25.0
+
+# Data & classical baseline
+scikit-learn>=1.4.0
+pandas>=2.2.0
+numpy>=1.26.0
+pyarrow>=15.0.0
+
+# Explainability & retrieval
+captum>=0.7.0
+sentence-transformers>=2.7.0
+faiss-cpu>=1.8.0
+
+# ONNX export & CPU INT8 quantization
+optimum>=1.19.0
+onnxruntime>=1.17.0
+huggingface_hub>=0.23.0
+

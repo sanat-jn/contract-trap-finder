@@ -1,0 +1,2 @@
+"""Contract Trap Finder package."""
+
